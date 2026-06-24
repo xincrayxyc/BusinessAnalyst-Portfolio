@@ -1,0 +1,42 @@
+<svg width="100%" viewBox="20 20 546 284" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>ML model building workflow</title>
+<desc>A flowchart showing the machine learning model building process: raw data feeds into data transformation, which feeds into model training using SAS and Python, which feeds into evaluation, which feeds into visualization, producing model insights as output.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8B8378" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<rect x="40" y="40" width="130" height="56" rx="8" fill="#F6F4EF" stroke="#8B8378" stroke-width="0.5"/>
+<text x="105" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#0B1F3A">Raw data</text>
+<text x="105" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="12" fill="#8B8378">Source datasets</text>
+
+<line x1="170" y1="68" x2="208" y2="68" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="208" y="40" width="150" height="56" rx="8" fill="#E1F0EA" stroke="#3A7B63" stroke-width="0.5"/>
+<text x="283" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#1D4536">Data transformation</text>
+<text x="283" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="12" fill="#3A7B63">Cleaning, feature prep</text>
+
+<line x1="358" y1="68" x2="396" y2="68" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="396" y="40" width="150" height="56" rx="8" fill="#EAE6F5" stroke="#5C4D8A" stroke-width="0.5"/>
+<text x="471" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#352a52">Model training</text>
+<text x="471" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="12" fill="#5C4D8A">SAS &amp; Python</text>
+
+<line x1="471" y1="96" x2="471" y2="134" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="396" y="134" width="150" height="56" rx="8" fill="#F8E9E2" stroke="#A85A37" stroke-width="0.5"/>
+<text x="471" y="154" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#6b3a23">Model evaluation</text>
+<text x="471" y="172" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="12" fill="#A85A37">Accuracy, error metrics</text>
+
+<line x1="396" y1="162" x2="358" y2="162" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="208" y="134" width="150" height="56" rx="8" fill="#FBF1DD" stroke="#B5894B" stroke-width="0.5"/>
+<text x="283" y="154" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#6b4d24">Visualization</text>
+<text x="283" y="172" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="12" fill="#B5894B">Charts, model output</text>
+
+<line x1="283" y1="190" x2="283" y2="228" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="183" y="228" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#8B8378" stroke-width="0.5"/>
+<text x="283" y="248" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#0B1F3A">Model insights</text>
+<text x="283" y="266" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="12" fill="#8B8378">Decision-ready output</text>
+
+</svg>

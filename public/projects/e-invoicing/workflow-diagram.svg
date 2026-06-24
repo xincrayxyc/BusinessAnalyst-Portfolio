@@ -1,0 +1,36 @@
+<svg width="100%" viewBox="20 20 546 200" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>E-Invoicing submission workflow</title>
+<desc>A flowchart showing the five-stage e-invoicing process: Receive, then Process, then Submit, then Validate, then Post Submission, with LHDN as the external validation authority.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8B8378" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<rect x="40" y="40" width="96" height="56" rx="8" fill="#F6F4EF" stroke="#8B8378" stroke-width="0.5"/>
+<text x="88" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#0B1F3A">Receive</text>
+<text x="88" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="11" fill="#8B8378">Invoice, CN, DN</text>
+
+<line x1="136" y1="68" x2="158" y2="68" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="158" y="40" width="96" height="56" rx="8" fill="#E1F0EA" stroke="#3A7B63" stroke-width="0.5"/>
+<text x="206" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#1D4536">Process</text>
+<text x="206" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="11" fill="#3A7B63">Map client data</text>
+
+<line x1="254" y1="68" x2="276" y2="68" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="276" y="40" width="96" height="56" rx="8" fill="#EAE6F5" stroke="#5C4D8A" stroke-width="0.5"/>
+<text x="324" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#352a52">Submit</text>
+<text x="324" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="11" fill="#5C4D8A">To LHDN</text>
+
+<line x1="372" y1="68" x2="394" y2="68" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="394" y="40" width="96" height="56" rx="8" fill="#F8E9E2" stroke="#A85A37" stroke-width="0.5"/>
+<text x="442" y="60" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#6b3a23">Validate</text>
+<text x="442" y="78" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="11" fill="#A85A37">LHDN response</text>
+
+<line x1="442" y1="96" x2="442" y2="134" stroke="#8B8378" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="346" y="134" width="192" height="56" rx="8" fill="#FBF1DD" stroke="#B5894B" stroke-width="0.5"/>
+<text x="442" y="154" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#6b4d24">Post submission</text>
+<text x="442" y="172" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="11" fill="#B5894B">Status synced to client system</text>
+
+</svg>
