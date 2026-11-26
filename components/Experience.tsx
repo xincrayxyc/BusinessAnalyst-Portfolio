@@ -1,15 +1,28 @@
 const EXPERIENCE = [
   {
-    date: "Mar 2026 — Present",
+    date: "Sep 2026 — Present",
     tag: "Current",
+    role: "Business Analyst, Corporate Solutions",
+    org: "Plaza Premium Group · Full time",
+    points: [
+      "Managed, enhanced and maintained Microsoft Power Apps and Power Automate solutions, and led their rollout across multiple regions",
+      "Worked with business users and vendors to map processes and requirements",
+      "Reviewed functional and technical specs and kept requirements traceable from specs through testing, training and go-live sign-off",
+      "Ran SIT, UAT and migration testing, coordinated rollouts and support, and managed change requests",
+      "Facilitated stakeholder meetings and workshops to align on business needs, shape solution proposals, and define how systems should support day-to-day operations",
+    ],
+  },
+  {
+    date: "Mar 2026 — Aug 2026",
+    tag: null,
     role: "Business Analyst",
     org: "Ewamed Sdn Bhd (Visamed International Sdn Bhd) · Full time",
     points: [
-      "Gather and document business requirements, functional specifications, and acceptance criteria",
-      "Manage UAT activities to confirm enhancements and solutions meet business needs",
-      "Coordinate with clients, stakeholders, and development teams throughout project delivery and go-live",
-      "Analyze business data and system performance to identify trends, issues, and improvement opportunities",
-      "Track project progress, risks, and key metrics to support informed decision-making",
+      "Gathered and documented business requirements, functional specifications, and acceptance criteria",
+      "Managed UAT activities to confirm enhancements and solutions met business needs",
+      "Coordinated with clients, stakeholders, and development teams throughout project delivery and go-live",
+      "Analyzed business data and system performance to identify trends, issues, and improvement opportunities",
+      "Tracked project progress, risks, and key metrics to support informed decision-making",
     ],
   },
   {

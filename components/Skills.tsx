@@ -7,6 +7,7 @@ const PROGRAMMING_SKILLS = [
 
 const TOOLS_SKILLS = [
   { name: "Power BI", level: "Advanced", pct: 90 },
+  { name: "Power Apps / Power Automate", level: "Competent", pct: 80 },
   { name: "SQL Server", level: "Advanced", pct: 90 },
   { name: "Jira / Confluence", level: "Advanced", pct: 90 },
   { name: "SAP / SAS / Streamlit / R Studio", level: "Applied", pct: 70 },
@@ -22,9 +23,9 @@ export default function Skills() {
         </div>
         <div className="skills-grid">
           <div>
-            <div className="skill-group-title">Programming &amp; Querying</div>
+            <div className="skill-group-title">Tools &amp; Platforms</div>
             <div className="skill-rows">
-              {PROGRAMMING_SKILLS.map((skill) => (
+              {TOOLS_SKILLS.map((skill) => (
                 <div key={skill.name}>
                   <div className="skill-row">
                     <span className="skill-name">{skill.name}</span>
@@ -41,9 +42,9 @@ export default function Skills() {
             </div>
           </div>
           <div>
-            <div className="skill-group-title">Tools &amp; Platforms</div>
+            <div className="skill-group-title">Programming &amp; Querying</div>
             <div className="skill-rows">
-              {TOOLS_SKILLS.map((skill) => (
+              {PROGRAMMING_SKILLS.map((skill) => (
                 <div key={skill.name}>
                   <div className="skill-row">
                     <span className="skill-name">{skill.name}</span>

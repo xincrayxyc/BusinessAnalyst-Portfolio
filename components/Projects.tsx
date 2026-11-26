@@ -14,6 +14,92 @@ const FILTERS = [
 const CASE_FILES: CaseFileData[] = [
   {
     id: "CASE 01",
+    title: "Commercial Approval System",
+    client: "Plaza Premium Group · Sales & Finance Application",
+    tags: ["bpm"],
+    filterTags: "bpm",
+    skillTags: ["Requirements Gathering", "Process Mapping", "Workflow Design", "Power Platform", "Vendor Management"],
+    background: (
+      <>
+        The <strong>sales department</strong> was running its commercial
+        approvals through a <strong>highly manual process</strong>, with
+        requests, figures, and sign-offs scattered across{" "}
+        <strong>Excel spreadsheets</strong> and <strong>email threads</strong>.
+        Without a <strong>central system</strong>, it was hard to tell where a
+        request stood, who had approved what, or which version of the numbers
+        was final. <strong>Commercial Approval</strong> is an app built on{" "}
+        <strong>Microsoft Power Platform</strong> to bring the whole approval
+        journey into <strong>one system</strong>, so every request is{" "}
+        <strong>recorded from submission to final approval</strong> and
+        everyone involved works from the <strong>same information</strong>.
+      </>
+    ),
+    role: (
+      <>
+        <strong>Compiled requirements</strong> from business users, mainly
+        the <strong>finance</strong> and <strong>sales teams</strong>, then{" "}
+        <strong>consolidated their ideas</strong> and worked through gaps and
+        conflicting requests before development started, to set the system up
+        for a better outcome. <strong>Designed the ideal workflow</strong>,{" "}
+        <strong>aligned it with internal teams</strong> first, and then{" "}
+        <strong>communicated our expectations to the vendor</strong> as a
+        clear, agreed baseline for the build.
+      </>
+    ),
+    methodologyTags: ["As-Is / To-Be Mapping", "Requirements Workshops", "Vendor Alignment"],
+    approachPending: false,
+    approachText: (
+      <>
+        Started by mapping the <strong>as-is process</strong>, tracing how a
+        request moved between sales and finance through spreadsheets and
+        emails, to find where <strong>delays</strong>,{" "}
+        <strong>duplicate data entry</strong>, and{" "}
+        <strong>lost visibility</strong> were happening. Ran{" "}
+        <strong>requirements sessions</strong> with sales and finance, first
+        separately and then together, so each team&apos;s needs were heard
+        before reconciling them. Turned the consolidated requirements into a{" "}
+        <strong>to-be workflow</strong> that defines{" "}
+        <strong>approval stages</strong>, <strong>roles and permissions</strong>,
+        and <strong>status tracking</strong>, and reviewed it internally
+        before walking the vendor through it. Requirements were then kept{" "}
+        <strong>traceable through testing</strong>, so what was delivered
+        matched what the business had agreed.
+      </>
+    ),
+    challengesPending: false,
+    challengesText: (
+      <>
+        Sales and finance came in with <strong>different priorities</strong>.
+        Sales wanted <strong>speed</strong>, while finance needed{" "}
+        <strong>proper checks and control</strong>, and ideas from both
+        sides were often <strong>scattered or overlapping</strong>. Much of
+        the existing process also lived in <strong>informal habits</strong>{" "}
+        rather than written rules, so it had to be turned into clear approval
+        logic. Getting <strong>internal agreement before involving the
+        vendor</strong> took extra rounds of discussion, but it meant the
+        vendor received <strong>one consistent set of expectations</strong>{" "}
+        instead of conflicting feedback mid-build.
+      </>
+    ),
+    outcome: (
+      <>
+        Replaced Excel and email tracking with a{" "}
+        <strong>single system of record</strong> for commercial approvals,
+        giving sales and finance <strong>real-time visibility</strong> of
+        each request&apos;s status and a{" "}
+        <strong>complete audit trail</strong> from submission to sign-off.
+        Approvals became <strong>easier to track</strong>, with{" "}
+        <strong>fewer follow-up emails</strong> and{" "}
+        <strong>clear ownership at every stage</strong>, building a more{" "}
+        <strong>transparent and accountable</strong> approval process.
+      </>
+    ),
+    images: ["/projects/commercial-approval/as-is-to-be.svg"],
+    imagesNote:
+      "Illustrative overview of the approval process before and after the Power Platform app.",
+  },
+  {
+    id: "CASE 02",
     title: "Astute Modernization",
     client: "Ewamed (Visamed International) · Healthcare System",
     tags: ["bpm", "agile"],
@@ -96,7 +182,7 @@ const CASE_FILES: CaseFileData[] = [
     ],
   },
   {
-    id: "CASE 02",
+    id: "CASE 03",
     title: "Qualitas+ App",
     client: "Ewamed (Visamed International) · Healthcare System",
     tags: ["bpm", "agile"],
@@ -174,7 +260,7 @@ const CASE_FILES: CaseFileData[] = [
     ],
   },
   {
-    id: "CASE 03",
+    id: "CASE 04",
     title: "PACS Modernization",
     client: "Ewamed (Visamed International) · Laundry Management System",
     tags: ["bpm", "agile"],
@@ -262,7 +348,7 @@ const CASE_FILES: CaseFileData[] = [
     ],
   },
   {
-    id: "CASE 04",
+    id: "CASE 05",
     title: "E-Invoicing Rollout",
     client: "Ewamed (Visamed International) · LHDN E-Invoicing Compliance",
     tags: ["bpm"],
@@ -336,7 +422,7 @@ const CASE_FILES: CaseFileData[] = [
     images: ["/projects/e-invoicing/workflow-diagram.svg"],
   },
   {
-    id: "CASE 05",
+    id: "CASE 06",
     title: "Business Intelligence Projects",
     client: "Accenture · Internal & Client Reporting",
     tags: ["data"],
@@ -404,7 +490,7 @@ const CASE_FILES: CaseFileData[] = [
       "Client dashboards can't be shown due to confidentiality. These are from a personal Power BI practice project using public sample data, shown here to demonstrate dashboard design and data modelling skills.",
   },
   {
-    id: "CASE 06",
+    id: "CASE 07",
     title: "Distributor Management System",
     client: "Accenture · Global Consumer Clients",
     tags: ["bpm"],

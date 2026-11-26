@@ -1,9 +1,15 @@
 const TIMELINE = [
   {
-    date: "MAR 2026 — PRESENT",
+    date: "SEP 2026 — PRESENT",
+    role: "Business Analyst, Corporate Solutions",
+    org: "Plaza Premium Group",
+    current: true,
+  },
+  {
+    date: "MAR 2026 — AUG 2026",
     role: "Business Analyst",
     org: "Ewamed Sdn Bhd (Visamed International)",
-    current: true,
+    current: false,
   },
   {
     date: "NOV 2024 — FEB 2026",
@@ -32,9 +38,10 @@ export default function Hero() {
         <p className="lede">
           I&apos;m a business analyst working at the intersection of process,
           data, and delivery — currently driving requirements, UAT, and
-          stakeholder coordination at Ewamed (Visamed International), after
-          two years across Accenture&apos;s global transformation practice
-          and a data analytics internship at AstraZeneca.
+          stakeholder coordination at Plaza Premium Group, after business
+          analysis at Ewamed (Visamed International), two years across
+          Accenture&apos;s global transformation practice, and a data
+          analytics internship at AstraZeneca.
         </p>
         <div className="hero-actions">
           <a href="#projects" className="btn btn-primary">

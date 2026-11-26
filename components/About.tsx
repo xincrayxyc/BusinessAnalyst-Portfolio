@@ -80,7 +80,7 @@ export default function About() {
               <div>
                 <div className="fact-label">Currently</div>
                 <div className="fact-value">
-                  Business Analyst @ Ewamed / Visamed International
+                  Business Analyst, Corporate Solutions @ Plaza Premium Group
                 </div>
               </div>
             </div>
